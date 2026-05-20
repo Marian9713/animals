@@ -1,0 +1,76 @@
+* {
+    background: #ffcccc;
+    font-family: "Balsamiq Sans", sans-serif;
+}
+
+.balsamiq-sans-regular {
+    font-family: "Balsamiq Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Центрує заголовок у вільному просторі */
+    gap: 20px; /* Створює обов'язковий безпечний відступ від логотипа */
+    width: 100%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+header img {
+    flex-shrink: 0; /* Не дозволяє логотипу стискатися */
+    max-height: 80px; /* Захищає логотип від надмірного збільшення */
+}
+
+header h1 {
+    flex-grow: 1; /* Дозволяє тексту займати весь доступний простір */
+    max-width: 80%; /* Обмежує ширину, щоб текст мав простір для маневру */
+    text-align: center;
+    margin: 0;
+
+    /* Головне для адаптивності: */
+    word-wrap: break-word; /* Дозволяє перенос довгих слів */
+    font-size: calc(
+        1.5vw + 14px
+    ); /* Текст буде плавно зменшуватися на малих екранах */
+}
+
+#task {
+    text-align: center; /* Центрує текст по горизонталі */
+    font-size: 3rem; /* Збільшує розмір шрифту */
+    margin-top: 20px; /* Відступ від шапки */
+    margin-bottom: 20px; /* Відступ від картинок тварин */
+    font-weight: bold; /* Робить текст жирним */
+}
+
+#animals {
+    display: flex !important; /* Вмикає режим флексбоксів */
+    flex-direction: row; /* Вишиковує елементи горизонтально в рядок */
+    flex-wrap: wrap; /* Дозволяє карткам переноситися, якщо екран замалий */
+    justify-content: center; /* Центрує весь рядок на сторінці */
+    gap: 30px; /* Робить красиві відступи між картками тварин */
+    align-items: flex-end; /* Вирівнює картки по нижньому краю */
+}
+.animal {
+    flex-direction: column;
+    display: flex;
+}
+
+.animal img {
+    width: 300px; /* Вкажіть бажану ширину (наприклад, 250px) */
+    height: 300px; /* Вкажіть таку ж висоту для квадратних картинок */
+    object-fit: cover; /* Обрізає краї зображення, щоб воно ідеально вписалося в квадрат */
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+button {
+    background: #ffffcc;
+    width: auto;
+    cursor: pointer;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 12px 24px;
+}

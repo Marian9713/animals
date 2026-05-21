@@ -11,99 +11,80 @@ const name9 =
 
 let currentStep = 1;
 
-function change_dog(button) {
+function checkAnswer(button, animalName) {
   let id_task = document.getElementById("task");
 
   if (currentStep === 1) {
-    id_task.innerHTML = name2; // Змінюємо текст завдання
-    button.disabled = true; // Блокуємо кнопку
-    currentStep = 2; // Переходимо до наступного кроку
-
-    // Автоматично скролимо сторінку на самий верх:
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_hors(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 2) {
-    id_task.innerHTML = name3; //
-    button.disabled = true; //
-    currentStep = 3; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_cat(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 3) {
-    id_task.innerHTML = name4; //
-    button.disabled = true; //
-    currentStep = 4; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_zebra(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 4) {
-    id_task.innerHTML = name5; //
-    button.disabled = true; //
-    currentStep = 5; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_fox(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 5) {
-    id_task.innerHTML = name6; //
-    button.disabled = true; //
-    currentStep = 6; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_lemur(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 6) {
-    id_task.innerHTML = name7; //
-    button.disabled = true; //
-    currentStep = 7; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_alpaka(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 7) {
-    id_task.innerHTML = name8; //
-    button.disabled = true; //
-    currentStep = 8; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-function change_kapibara(button) {
-  let id_task = document.getElementById("task");
-
-  if (currentStep === 8) {
-    id_task.innerHTML = name9; //
-    button.disabled = true; //
-    currentStep = 9; //
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (animalName === "собака") {
+      id_task.innerHTML = name2;
+      button.disabled = true;
+      currentStep = 2;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай собаку.");
+    }
+  } else if (currentStep === 2) {
+    if (animalName === "кінь") {
+      id_task.innerHTML = name3;
+      button.disabled = true;
+      currentStep = 3;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай коня.");
+    }
+  } else if (currentStep === 3) {
+    if (animalName === "кішка") {
+      id_task.innerHTML = name4;
+      button.disabled = true;
+      currentStep = 4;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай кішку.");
+    }
+  } else if (currentStep === 4) {
+    if (animalName === "зебра") {
+      id_task.innerHTML = name5;
+      button.disabled = true;
+      currentStep = 5;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай зебру.");
+    }
+  } else if (currentStep === 5) {
+    if (animalName === "лисиця") {
+      id_task.innerHTML = name6;
+      button.disabled = true;
+      currentStep = 6;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай лисицю.");
+    }
+  } else if (currentStep === 6) {
+    if (animalName === "лемур") {
+      id_task.innerHTML = name7;
+      button.disabled = true;
+      currentStep = 7;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай лемура.");
+    }
+  } else if (currentStep === 7) {
+    if (animalName === "альпака") {
+      id_task.innerHTML = name8;
+      button.disabled = true;
+      currentStep = 8;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай альпаку.");
+    }
+  } else if (currentStep === 8) {
+    if (animalName === "капібара") {
+      id_task.innerHTML = name9;
+      button.disabled = true;
+      currentStep = 9;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      alert("Невірно! Шукай капібару.");
+    }
   }
 }

@@ -74,3 +74,37 @@ button {
     border-bottom-right-radius: 15px;
     padding: 12px 24px;
 }
+
+css/* Контейнер для частинок, який перекриває екран і пропускає кліки миші */
+.confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; /* Елементи салюту не заважатимуть клікати */
+    z-index: 9999; /* Відображається поверх усього сайту */
+    overflow: hidden;
+}
+
+/* Стиль однієї кольорової частинки */
+.confetti-piece {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%; /* Робимо частинку круглою */
+    animation: explode 1.5s ease-out forwards; /* Запускаємо анімацію вибуху */
+}
+
+/* Анімація розлітання в різні боки під дією "гравітації" */
+@keyframes explode {
+    0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        /* Змінні --x та --y ми будемо задавати випадково через JavaScript */
+        transform: translate(var(--x), var(--y)) scale(0.3);
+        opacity: 0; /* Частинка плавно зникає наприкінці */
+    }
+}
